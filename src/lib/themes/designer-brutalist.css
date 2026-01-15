@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500;700&display=swap');
+
+/* Designer Brutalist Theme */
+@theme {
+  /* Core palette */
+  --color-background: #f5f5f5;
+  --color-card: #ffffff;
+  --color-border: #0a0a0a;
+  --color-foreground: #0a0a0a;
+  --color-muted: #4b4b4b;
+
+  /* Brand colors */
+  --color-primary: #ff0000;
+  --color-secondary: #0000ff;
+  --color-accent: #ffff00;
+
+  /* Text colors for different surfaces */
+  --color-on-primary: #ffffff;
+  --color-on-background: #0a0a0a;
+
+  /* Hero gradients */
+  --color-hero-from: #0a0a0a;
+  --color-hero-via: #1a1a1a;
+  --color-hero-to: #0a0a0a;
+
+  /* Prose overrides */
+  --color-prose-link: #ff0000;
+  --color-prose-code-bg: #efefef;
+  --color-prose-pre-bg: #efefef;
+}
+
+@layer base {
+  body {
+    font-family: 'IBM Plex Mono', monospace;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+}
